@@ -1,0 +1,2 @@
+# All text is LF in the working tree, whatever core.autocrlf says on the Windows working copy (WS-GOV-105).
+* text=auto eol=lf
