@@ -76,7 +76,7 @@
     },
     {
       "description": "WS-GOV-262 local weekly dependency path: this repository list is the single source for which apps are on the local weekly path. Adding or removing a name is the per-app switch for both settings together: no ordinary PRs (every non-security update waits behind Dependency Dashboard approval) and a three-day minimum release age for third-party updates. Must stay BEFORE the internal shared cores zero-day rule right after it, so that rule keeps the last word for the cores.",
-      "matchRepositories": ["bigler-webapps/jg-ferien"],
+      "matchRepositories": ["bigler-webapps/jg-ferien", "bigler-webapps/kerzenziehen"],
       "dependencyDashboardApproval": true,
       "minimumReleaseAge": "3 days"
     },
