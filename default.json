@@ -75,11 +75,12 @@
       "allowedVersions": "<9"
     },
     {
-      "description": "WS-GOV-262 local weekly dependency path: this repository list is the single source for which apps and central infra repositories (WM-RT-86) are on the local weekly path. Adding or removing a name is the per-app switch for both settings together: no ordinary PRs (every non-security update waits behind Dependency Dashboard approval) and a three-day minimum release age for third-party updates. Must stay BEFORE the internal shared cores zero-day rule right after it, so that rule keeps the last word for the cores.",
+      "description": "WS-GOV-262 local weekly dependency path: this repository list is the single source for which apps, central infra repositories (WM-RT-86) and shared cores (WM-RT-88) are on the local weekly path. Adding or removing a name is the per-app switch for both settings together: no ordinary PRs (every non-security update waits behind Dependency Dashboard approval) and a three-day minimum release age for third-party updates. Must stay BEFORE the internal shared cores zero-day rule right after it, so that rule keeps the last word for the cores.",
       "matchRepositories": [
         "bigler-webapps/bigler-consult",
         "bigler-webapps/Cinevia",
         "bigler-webapps/cockpit",
+        "bigler-webapps/django-core-micha",
         "bigler-webapps/fitness-monitor",
         "bigler-webapps/Gustav",
         "bigler-webapps/hram",
@@ -93,6 +94,7 @@
         "bigler-webapps/spesix",
         "bigler-webapps/survey_app",
         "bigler-webapps/survey_contact_app",
+        "bigler-webapps/ui-core-micha",
         "bigler-webapps/webapp-management",
         "bigler-webapps/webapp-ops-scripts",
         "bigler-webapps/webshop-guenter",
