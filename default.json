@@ -63,7 +63,7 @@
       "groupName": "java non-major"
     },
     {
-      "description": "Internal shared cores: own non-major group. PAIRED with minimumReleaseAge 0 below and with the automerge:false override in auto-merge.json - with no soak, the weekly routine's changelog check is the only delay between publish and merge, so these must never auto-merge.",
+      "description": "Internal shared cores: own non-major group. PAIRED with minimumReleaseAge 0 below: with no soak, the changelog check of the weekly round is the only delay between publish and merge. No preset merges anything by itself (auto-merge.json).",
       "matchPackageNames": ["/^django[-_.]core[-_.]micha$/i", "/^@micha\\.bigler\\//"],
       "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
       "groupName": "internal shared cores",
@@ -107,7 +107,7 @@
       "minimumReleaseAge": "3 days"
     },
     {
-      "description": "Internal shared cores come from repos with mandatory independent review, so the seven-day soak buys nothing and starves consumers already on a recent release. PAIRED with automerge:false in auto-merge.json. Must stay AFTER the local-path rule (WS-GOV-262) so a listed repository keeps zero days for the cores.",
+      "description": "Internal shared cores come from repos with mandatory independent review, so the seven-day soak buys nothing and starves consumers already on a recent release. Must stay AFTER the local-path rule (WS-GOV-262) so a listed repository keeps zero days for the cores.",
       "matchPackageNames": ["/^django[-_.]core[-_.]micha$/i", "/^@micha\\.bigler\\//"],
       "minimumReleaseAge": "0 days"
     }
